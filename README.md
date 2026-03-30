@@ -17,16 +17,16 @@ Works on **Mac**, **Linux**, and **Windows**.
 
 ## Installation
 
-### Claude Code (with Superpowers plugin)
-
-Copy the `azamra-halacha/` folder into your local skills directory:
+### One-liner (Mac / Linux)
 
 ```bash
-# Mac / Linux
-cp -r azamra-halacha ~/.claude/plugins/local/skills/
+git clone https://github.com/pini236/azamra-halacha /tmp/azamra-halacha && cp -r /tmp/azamra-halacha/azamra-halacha ~/.claude/plugins/local/skills/
+```
 
-# Windows (PowerShell)
-Copy-Item -Recurse azamra-halacha "$env:APPDATA\.claude\plugins\local\skills\"
+### One-liner (Windows PowerShell)
+
+```powershell
+git clone https://github.com/pini236/azamra-halacha "$env:TEMP\azamra-halacha"; Copy-Item -Recurse "$env:TEMP\azamra-halacha\azamra-halacha" "$env:APPDATA\.claude\plugins\local\skills\"
 ```
 
 Then restart Claude Code. Ask any halacha question — the skill activates automatically.
